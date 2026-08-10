@@ -1,0 +1,23 @@
+{
+  "name": "C & C++ WebAssembly Online IDE & Compiler",
+  "short_name": "C/C++ IDE",
+  "description": "Fast, 100% offline-capable serverless C and C++ web application IDE & compiler.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0d0e12",
+  "theme_color": "#10b981",
+  "icons": [
+    {
+      "src": "/icon-192.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-512.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

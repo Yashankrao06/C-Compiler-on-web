@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#10b981" />
+    <meta name="description" content="100% Offline C and C++ WebAssembly Online IDE & Compiler. Runs client-side in browser with zero server dependencies." />
+    <title>C &amp; C++ WebAssembly Online IDE &amp; Compiler (100% Offline)</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="manifest" href="/manifest.json" />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+    <script>
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', () => {
+          navigator.serviceWorker.register('/sw.js').then((reg) => {
+            console.log('SW registered successfully:', reg.scope);
+          }).catch((err) => {
+            console.error('SW registration failed:', err);
+          });
+        });
+      }
+    </script>
+  </body>
+</html>
+

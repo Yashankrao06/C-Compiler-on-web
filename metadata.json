@@ -1,0 +1,6 @@
+{
+  "name": "C++ WebAssembly Compiler",
+  "description": "Client-side, serverless C++ compiler and interactive execution environment running in WebAssembly.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
